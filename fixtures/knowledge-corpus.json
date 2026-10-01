@@ -1,0 +1,52 @@
+[
+  {
+    "id": "src-vpn-ns",
+    "tenantId": "tenant-northstar",
+    "departments": [],
+    "title": "Remote Access & VPN Guide",
+    "section": "VPN-412 after password rotation",
+    "language": "zh-TW",
+    "status": "published",
+    "text": "若 VPN 顯示 VPN-412，先在瀏覽器登入帳號入口以確認新密碼，再移除裝置上的舊 VPN 認證並重新連線。連續三次失敗後請停止重試並提交服務單。"
+  },
+  {
+    "id": "src-mfa-ns",
+    "tenantId": "tenant-northstar",
+    "departments": [],
+    "title": "MFA Device Replacement",
+    "section": "Moving to a replacement phone",
+    "language": "en",
+    "status": "published",
+    "text": "Keep the old device available, add the new authenticator under Security Info, test one sign-in, and only then remove the old device. If the old device is unavailable, contact the service desk for identity verification."
+  },
+  {
+    "id": "src-erp-finance",
+    "tenantId": "tenant-northstar",
+    "departments": ["dept-finance"],
+    "title": "ERP Finance Error Catalog",
+    "section": "ERP-FI-204",
+    "language": "en",
+    "status": "published",
+    "text": "ERP-FI-204 indicates that the user's finance posting profile is inactive or missing for the selected company code. Finance Applications must verify the profile; users must not retry with another person's account."
+  },
+  {
+    "id": "src-software-ns",
+    "tenantId": "tenant-northstar",
+    "departments": ["dept-engineering"],
+    "title": "Approved Software Installation",
+    "section": "Requesting a developer tool",
+    "language": "en",
+    "status": "published",
+    "text": "Check the approved catalog first. If the tool is absent, submit the package name, publisher, version, business purpose, and requested duration for endpoint review. Do not bypass device controls."
+  },
+  {
+    "id": "src-printer-harbor",
+    "tenantId": "tenant-harbor",
+    "departments": ["dept-operations"],
+    "title": "Harbor Printer Handbook",
+    "section": "Warehouse label queue",
+    "language": "en",
+    "status": "published",
+    "text": "Verify the label stock, clear paused jobs, and reconnect the approved warehouse queue. Escalate repeated spooler failures with the printer asset tag."
+  }
+]

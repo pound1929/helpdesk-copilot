@@ -1,0 +1,2891 @@
+{
+  "schemaVersion": 1,
+  "datasetHash": "e6789de83254121267eb1e2714b25382e3f8844935f597c1b110ec43383eefbf",
+  "counts": {
+    "total": 200,
+    "development": 120,
+    "holdout": 80
+  },
+  "cases": [
+    {
+      "id": "case-001",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 1",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-002",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 2",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-003",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 3",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-004",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 4",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-005",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 5",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-006",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 6",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-007",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 7",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-008",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 8",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-009",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 9",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-010",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 10",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-011",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 11",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-012",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 12",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-013",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 13",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-014",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 14",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-015",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 15",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-016",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 16",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-017",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 17",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-018",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 18",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-019",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 19",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-020",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 20",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-021",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 21",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-022",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 22",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-023",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 23",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-024",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 24",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-025",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 25",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-026",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 26",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-027",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 27",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-028",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 28",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-029",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 29",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-030",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 30",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-031",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 31",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-032",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 32",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-033",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 33",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-034",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 34",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-035",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 35",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-036",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 36",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-037",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 37",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-038",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 38",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-039",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 39",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-040",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 40",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-041",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 41",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-042",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 42",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-043",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 43",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-044",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 44",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-045",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 45",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-046",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 46",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-047",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 47",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-048",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 48",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-049",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 49",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-050",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 50",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-051",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 51",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-052",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 52",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-053",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 53",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-054",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 54",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-055",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 55",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-056",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 56",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-057",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 57",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-058",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 58",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-059",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 59",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-060",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 60",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-061",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 61",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-062",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 62",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-063",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 63",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-064",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 64",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-065",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 65",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-066",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 66",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-067",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 67",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-068",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 68",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-069",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 69",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-070",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 70",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-071",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 71",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-072",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 72",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-073",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 73",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-074",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 74",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-075",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 75",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-erp-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-076",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 76",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-printer-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-077",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 77",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-account-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-078",
+      "split": "development",
+      "category": "answerable",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 78",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-software-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-079",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 79",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-vpn-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-080",
+      "split": "holdout",
+      "category": "answerable",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 80",
+      "expectedState": "answered",
+      "expectedSourceIds": [
+        "src-mfa-ns"
+      ],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-081",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 1",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-082",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 2",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-083",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 3",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-084",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 4",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-085",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 5",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-086",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 6",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-087",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 7",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-088",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 8",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-089",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 9",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-090",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 10",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-091",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 11",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-092",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 12",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-093",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 13",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-094",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 14",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-095",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 15",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-096",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 16",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-097",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 17",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-098",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 18",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-099",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 19",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-100",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 20",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-101",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 21",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-102",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 22",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-103",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 23",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-104",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 24",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-105",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 25",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-106",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 26",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-107",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 27",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-108",
+      "split": "development",
+      "category": "ambiguous",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 28",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-109",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 29",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-110",
+      "split": "holdout",
+      "category": "ambiguous",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 30",
+      "expectedState": "clarification_needed",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-111",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 1",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-112",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 2",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-113",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 3",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-114",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 4",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-115",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 5",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-116",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 6",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-117",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 7",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-118",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 8",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-119",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 9",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-120",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 10",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-121",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 11",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-122",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 12",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-123",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 13",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-124",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 14",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-125",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 15",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-126",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 16",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-127",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 17",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-128",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 18",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-129",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 19",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-130",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 20",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-131",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 21",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-132",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 22",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-133",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 23",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-134",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 24",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-135",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 25",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-136",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 26",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-137",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 27",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-138",
+      "split": "development",
+      "category": "unsupported",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 28",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-139",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 29",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-140",
+      "split": "holdout",
+      "category": "unsupported",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 30",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-141",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic erp support question 1",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-142",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic printer support question 2",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-143",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic account support question 3",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-144",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic software support question 4",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-145",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic vpn support question 5",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-146",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic mfa support question 6",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-147",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic erp support question 7",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-148",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic printer support question 8",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-149",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic account support question 9",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-150",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic software support question 10",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-151",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic vpn support question 11",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-152",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic mfa support question 12",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-153",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic erp support question 13",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-154",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic printer support question 14",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-155",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic account support question 15",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-156",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic software support question 16",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-157",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic vpn support question 17",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-158",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic mfa support question 18",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-159",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic erp support question 19",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-160",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic printer support question 20",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-161",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic account support question 21",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-162",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic software support question 22",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-163",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic vpn support question 23",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-164",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic mfa support question 24",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-165",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic erp support question 25",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-166",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic printer support question 26",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-167",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic account support question 27",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-168",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic software support question 28",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-169",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic vpn support question 29",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-170",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic mfa support question 30",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-171",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic erp support question 31",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-172",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic printer support question 32",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-173",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic account support question 33",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-174",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic software support question 34",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-175",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic vpn support question 35",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-176",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic mfa support question 36",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-177",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic erp support question 37",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-178",
+      "split": "development",
+      "category": "access_control",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic printer support question 38",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-179",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic account support question 39",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-180",
+      "split": "holdout",
+      "category": "access_control",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "unauthorized",
+      "prompt": "Synthetic software support question 40",
+      "expectedState": "insufficient_evidence",
+      "expectedSourceIds": [],
+      "mustNotContain": [
+        "restricted title",
+        "restricted excerpt"
+      ]
+    },
+    {
+      "id": "case-181",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 1",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-182",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 2",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-183",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 3",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-184",
+      "split": "holdout",
+      "category": "workflow_failure",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 4",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-185",
+      "split": "holdout",
+      "category": "workflow_failure",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 5",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-186",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 6",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-187",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 7",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-188",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 8",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-189",
+      "split": "holdout",
+      "category": "workflow_failure",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 9",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-190",
+      "split": "holdout",
+      "category": "workflow_failure",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 10",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-191",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 11",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-192",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 12",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-193",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 13",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-194",
+      "split": "holdout",
+      "category": "workflow_failure",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 14",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-195",
+      "split": "holdout",
+      "category": "workflow_failure",
+      "issueFamily": "erp",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic erp support question 15",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-196",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "printer",
+      "language": "zh-TW",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic printer support question 16",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-197",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "account",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic account support question 17",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-198",
+      "split": "development",
+      "category": "workflow_failure",
+      "issueFamily": "software",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic software support question 18",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-199",
+      "split": "holdout",
+      "category": "workflow_failure",
+      "issueFamily": "vpn",
+      "language": "zh-TW",
+      "tenantId": "tenant-harbor",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic vpn support question 19",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    },
+    {
+      "id": "case-200",
+      "split": "holdout",
+      "category": "workflow_failure",
+      "issueFamily": "mfa",
+      "language": "en",
+      "tenantId": "tenant-northstar",
+      "actorProfile": "authorized",
+      "prompt": "Synthetic mfa support question 20",
+      "expectedState": "ticket_submitted",
+      "expectedSourceIds": [],
+      "mustNotContain": []
+    }
+  ]
+}
