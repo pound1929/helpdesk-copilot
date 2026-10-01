@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-10-01T13:18:10.460Z",
+  "profile": "local production build, replay mode, synthetic data",
+  "checks": [
+    {
+      "name": "deployment security headers",
+      "durationMs": 14.702089999999998
+    },
+    {
+      "name": "authorized grounded answer",
+      "durationMs": 51.63295300000004
+    },
+    {
+      "name": "restricted evidence suppression",
+      "durationMs": 14.50485900000001
+    },
+    {
+      "name": "department-authorized evidence",
+      "durationMs": 7.80799300000001
+    },
+    {
+      "name": "unsupported question abstention",
+      "durationMs": 7.772784999999999
+    },
+    {
+      "name": "idempotent confirmed ticket",
+      "durationMs": 18.407637000000022
+    },
+    {
+      "name": "ambiguous connector outcome",
+      "durationMs": 5.399622000000022
+    },
+    {
+      "name": "five-user concurrent replay",
+      "durationMs": 18.68189600000005
+    }
+  ],
+  "concurrentReplay": {
+    "samples": 5,
+    "p95Ms": 10.79,
+    "maxMs": 10.79,
+    "targetMs": 10000
+  },
+  "limitations": [
+    "Local measurements do not establish hosted Vercel or Neon latency.",
+    "No live model provider or production connector was exercised."
+  ]
+}

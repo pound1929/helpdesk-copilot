@@ -36,6 +36,13 @@ export function confirmDraft(input: {
   ) {
     throw new ApiError(403, "DRAFT_FORBIDDEN", "This draft is not available.");
   }
+
+  const key = ticketIdempotencyKey(draft.tenantId, input.idempotencyKey);
+  const existingTicketId = store.idempotency.get(key);
+  if (existingTicketId) {
+    return store.tickets.find((ticket) => ticket.id === existingTicketId)!;
+  }
+
   if (new Date(draft.expiresAt).getTime() <= Date.now()) {
     draft.status = "expired";
     throw new ApiError(409, "DRAFT_EXPIRED", "This confirmation has expired.");
@@ -50,12 +57,6 @@ export function confirmDraft(input: {
       "CONFIRMATION_MISMATCH",
       "The confirmed payload no longer matches the draft.",
     );
-  }
-
-  const key = ticketIdempotencyKey(draft.tenantId, input.idempotencyKey);
-  const existingTicketId = store.idempotency.get(key);
-  if (existingTicketId) {
-    return store.tickets.find((ticket) => ticket.id === existingTicketId)!;
   }
 
   const now = new Date().toISOString();

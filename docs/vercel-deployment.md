@@ -50,6 +50,21 @@ Verify both preview and production:
 - quota exhaustion and provider timeout if optional live mode is enabled;
 - no secrets or answer/source text in logs.
 
+After a deployment is available, run the repository verification against its
+public URL:
+
+```bash
+RELEASE_VERIFY_BASE_URL=https://your-deployment.example \
+  npm run verify:release
+```
+
+The command checks response privacy/request IDs, grounded and abstained answer
+states, restricted evidence suppression, department authorization, idempotent
+ticket retries, simulated connector ambiguity, and five concurrent replay
+requests. The generated report is written to
+`reports/release-verification.json`. Hosted latency must be reported
+separately from local measurements.
+
 ## Optional live mode
 
 Live inference is intentionally not wired into release one. A future

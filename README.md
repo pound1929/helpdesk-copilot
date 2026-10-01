@@ -52,6 +52,16 @@ python3 scripts/ingest_knowledge.py
 ```
 
 `npm run check` runs lint, typecheck, unit tests, and the production build.
+`npm run check:release` adds API-level verification for evidence isolation,
+abstention, idempotent ticket retries, ambiguous connector outcomes, response
+headers, and five-user concurrent replay.
+
+To run the same release checks against a deployed replay environment:
+
+```bash
+RELEASE_VERIFY_BASE_URL=https://your-deployment.example \
+  npm run verify:release
+```
 
 ## PostgreSQL / Neon profile
 
@@ -79,6 +89,7 @@ lib/server/              Identity, policy, seed, store, and services
 db/migrations/           PostgreSQL + pgvector schema and synthetic seed
 fixtures/                Synthetic knowledge and evaluation cases
 scripts/                 Offline ingestion and evaluation utilities
+reports/                 Reproducible local release verification output
 tests/                   Authorization, replay, and workflow tests
 docs/                    Architecture, threat model, claims, deployment
 ```
