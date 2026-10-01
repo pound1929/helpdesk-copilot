@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-10-01T13:18:10.460Z",
+  "generatedAt": "2026-10-01T21:48:38.009Z",
   "profile": "local production build, replay mode, synthetic data",
   "checks": [
     {
       "name": "deployment security headers",
-      "durationMs": 14.702089999999998
+      "durationMs": 10.996355999999992
     },
     {
       "name": "authorized grounded answer",
-      "durationMs": 51.63295300000004
+      "durationMs": 37.93059000000005
     },
     {
       "name": "restricted evidence suppression",
-      "durationMs": 14.50485900000001
+      "durationMs": 12.153697999999963
     },
     {
       "name": "department-authorized evidence",
-      "durationMs": 7.80799300000001
+      "durationMs": 7.059789000000023
     },
     {
       "name": "unsupported question abstention",
-      "durationMs": 7.772784999999999
+      "durationMs": 6.7761540000000196
     },
     {
       "name": "idempotent confirmed ticket",
-      "durationMs": 18.407637000000022
+      "durationMs": 22.511031000000003
     },
     {
       "name": "ambiguous connector outcome",
-      "durationMs": 5.399622000000022
+      "durationMs": 5.73795599999994
     },
     {
       "name": "five-user concurrent replay",
-      "durationMs": 18.68189600000005
+      "durationMs": 19.567553999999973
     }
   ],
   "concurrentReplay": {
     "samples": 5,
-    "p95Ms": 10.79,
-    "maxMs": 10.79,
+    "p95Ms": 8.16,
+    "maxMs": 8.16,
     "targetMs": 10000
   },
   "limitations": [

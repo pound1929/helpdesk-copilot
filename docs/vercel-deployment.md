@@ -18,8 +18,16 @@ background `after()` or `waitUntil()` execution.
 ```text
 DEMO_MODE=replay
 DEMO_ALLOW_IDENTITY_SWITCH=true
+DEMO_SIGNING_SECRET=<long random value>
 DATABASE_URL=<optional Neon pooled connection>
 ```
+
+`DEMO_SIGNING_SECRET` keeps replay conversation and ticket confirmation tokens
+valid across independent serverless functions. It is not a model-provider
+credential, must remain server-side, and should differ between environments.
+Without `DATABASE_URL`, confirmed synthetic tickets are retained in signed,
+HTTP-only browser cookies for 24 hours; durable shared persistence remains an
+optional Neon concern.
 
 For a production-like review, use a separate preview database and set
 `DEMO_ALLOW_IDENTITY_SWITCH=false`. Never reuse preview credentials or data in

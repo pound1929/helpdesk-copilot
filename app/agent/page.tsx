@@ -4,7 +4,7 @@ import { getAgentPageData } from "@/lib/server/dashboard";
 
 export default async function AgentPage() {
   const identity = await getCurrentIdentity();
-  const data = getAgentPageData(identity);
+  const data = await getAgentPageData(identity);
 
   return (
     <>

@@ -95,6 +95,7 @@ export type TicketDraft = {
   payloadHash: string;
   expiresAt: string;
   status: "awaiting_confirmation" | "confirmed" | "expired";
+  confirmationToken: string;
 };
 
 export type TicketReply = {

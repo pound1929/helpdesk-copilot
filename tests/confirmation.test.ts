@@ -29,6 +29,7 @@ function draft(overrides: Partial<TicketDraft> = {}): TicketDraft {
     payloadHash: "",
     expiresAt: "2030-01-01T00:15:00.000Z",
     status: "awaiting_confirmation",
+    confirmationToken: "test-confirmation-token",
     ...overrides,
   };
   return {

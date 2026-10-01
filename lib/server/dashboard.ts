@@ -13,7 +13,10 @@ import {
   sources,
 } from "@/lib/server/seed";
 import { store } from "@/lib/server/store";
-import { visibleTickets } from "@/lib/server/tickets";
+import {
+  currentTicketReceipts,
+  visibleTickets,
+} from "@/lib/server/tickets";
 
 export function getShellData(identity: Identity) {
   return {
@@ -43,17 +46,17 @@ export function getShellData(identity: Identity) {
   };
 }
 
-export function getTicketsPageData(identity: Identity) {
-  return visibleTickets(identity);
+export async function getTicketsPageData(identity: Identity) {
+  return visibleTickets(identity, await currentTicketReceipts());
 }
 
-export function getAgentPageData(identity: Identity) {
+export async function getAgentPageData(identity: Identity) {
   if (!canWorkTickets(identity)) {
     return { allowed: false as const, tickets: [] };
   }
   return {
     allowed: true as const,
-    tickets: visibleTickets(identity),
+    tickets: visibleTickets(identity, await currentTicketReceipts()),
   };
 }
 
@@ -74,8 +77,11 @@ export function getEvaluationPageData(identity: Identity) {
   };
 }
 
-export function getOperationsData(identity: Identity) {
-  const tenantTickets = store.tickets.filter(
+export async function getOperationsData(identity: Identity) {
+  const tenantTickets = visibleTickets(
+    identity,
+    await currentTicketReceipts(),
+  ).filter(
     (ticket) => ticket.tenantId === identity.tenantId,
   );
   return {

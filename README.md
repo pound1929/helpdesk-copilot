@@ -63,6 +63,10 @@ RELEASE_VERIFY_BASE_URL=https://your-deployment.example \
   npm run verify:release
 ```
 
+Serverless replay deployments also require a long random
+`DEMO_SIGNING_SECRET` so synthetic workflow receipts can be verified across
+independent Route Handler functions. No model-provider key is required.
+
 ## PostgreSQL / Neon profile
 
 The release-oriented schema in `db/migrations` uses PostgreSQL, pgvector,

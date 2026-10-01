@@ -4,7 +4,7 @@ import { getTicketsPageData } from "@/lib/server/dashboard";
 
 export default async function TicketsPage() {
   const identity = await getCurrentIdentity();
-  const tickets = getTicketsPageData(identity);
+  const tickets = await getTicketsPageData(identity);
 
   return (
     <>

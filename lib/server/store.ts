@@ -7,7 +7,6 @@ import type {
   Conversation,
   Ticket,
   TicketDraft,
-  TicketPriority,
 } from "@/lib/domain";
 import { initialTickets } from "@/lib/server/seed";
 
@@ -65,35 +64,4 @@ export function appendAudit(
     id: makeId("audit"),
     createdAt: new Date().toISOString(),
   });
-}
-
-export function createTicketDraft(input: {
-  tenantId: string;
-  actorId: string;
-  question: string;
-  summary: string;
-  category: string;
-  priority: TicketPriority;
-}) {
-  const nonce = randomUUID();
-  const payload = {
-    tenantId: input.tenantId,
-    actorId: input.actorId,
-    summary: input.summary,
-    category: input.category,
-    priority: input.priority,
-    destination: "Northstar Service Desk",
-    nonce,
-  };
-  const draft: TicketDraft = {
-    id: makeId("draft"),
-    ...input,
-    destination: "Northstar Service Desk",
-    nonce,
-    payloadHash: payloadHash(payload),
-    expiresAt: new Date(Date.now() + 15 * 60 * 1000).toISOString(),
-    status: "awaiting_confirmation",
-  };
-  store.ticketDrafts.push(draft);
-  return draft;
 }

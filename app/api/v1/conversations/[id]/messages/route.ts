@@ -2,8 +2,8 @@ import { z } from "zod";
 
 import { resolveRequestIdentity } from "@/lib/server/auth";
 import { answerReplay } from "@/lib/server/copilot";
-import { ApiError, errorResponse, json } from "@/lib/server/http";
-import { store } from "@/lib/server/store";
+import { resolveConversation } from "@/lib/server/conversations";
+import { errorResponse, json } from "@/lib/server/http";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -19,20 +19,7 @@ export async function POST(
   try {
     const identity = await resolveRequestIdentity(request);
     const { id } = await context.params;
-    const conversation = store.conversations.find(
-      (candidate) => candidate.id === id,
-    );
-    if (
-      !conversation ||
-      conversation.tenantId !== identity.tenantId ||
-      conversation.actorId !== identity.id
-    ) {
-      throw new ApiError(
-        404,
-        "CONVERSATION_NOT_FOUND",
-        "Conversation not found.",
-      );
-    }
+    const conversation = resolveConversation(identity, id);
     const input = messageSchema.parse(await request.json());
     return json(
       answerReplay({

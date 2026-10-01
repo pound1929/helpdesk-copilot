@@ -1,6 +1,9 @@
 import { resolveRequestIdentity } from "@/lib/server/auth";
 import { errorResponse, json } from "@/lib/server/http";
-import { getVisibleTicket } from "@/lib/server/tickets";
+import {
+  getVisibleTicket,
+  ticketReceiptsFromCookieHeader,
+} from "@/lib/server/tickets";
 
 export async function GET(
   request: Request,
@@ -9,7 +12,13 @@ export async function GET(
   try {
     const identity = await resolveRequestIdentity(request);
     const { id } = await context.params;
-    return json(getVisibleTicket(identity, id));
+    return json(
+      getVisibleTicket(
+        identity,
+        id,
+        ticketReceiptsFromCookieHeader(request.headers.get("cookie")),
+      ),
+    );
   } catch (reason) {
     return errorResponse(reason);
   }

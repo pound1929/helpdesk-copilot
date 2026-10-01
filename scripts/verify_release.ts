@@ -21,6 +21,7 @@ type Answer = {
 type TicketDraft = {
   id: string;
   nonce: string;
+  confirmationToken: string;
 };
 
 type Ticket = {
@@ -39,6 +40,7 @@ const port = Number(process.env.RELEASE_VERIFY_PORT ?? 3417);
 const externalBaseUrl = process.env.RELEASE_VERIFY_BASE_URL?.replace(/\/$/, "");
 const baseUrl = externalBaseUrl ?? `http://127.0.0.1:${port}`;
 const results: CheckResult[] = [];
+const cookieJar = new Map<string, string>();
 
 function headers(identityId: string) {
   return {
@@ -57,9 +59,18 @@ async function request<T>(
     ...requestInit,
     headers: {
       ...headers(identityId),
+      ...(cookieJar.size
+        ? { Cookie: [...cookieJar.values()].join("; ") }
+        : {}),
       ...requestInit.headers,
     },
   });
+  const setCookie = response.headers.get("set-cookie");
+  if (setCookie) {
+    const [cookie] = setCookie.split(";", 1);
+    const [name] = cookie.split("=", 1);
+    cookieJar.set(name, cookie);
+  }
   const body = (await response.json()) as ApiEnvelope<T> | {
     error: { code: string; message: string };
     requestId: string;
@@ -140,6 +151,7 @@ async function confirmDraft(
         nonce: draft.nonce,
         idempotencyKey,
         simulator,
+        confirmationToken: draft.confirmationToken,
       }),
     },
   );
@@ -290,10 +302,15 @@ async function verify() {
       maxMs: Number(Math.max(...concurrentLatencies).toFixed(2)),
       targetMs: 10_000,
     },
-    limitations: [
-      "Local measurements do not establish hosted Vercel or Neon latency.",
-      "No live model provider or production connector was exercised.",
-    ],
+    limitations: externalBaseUrl
+      ? [
+          "Hosted measurements reflect one temporary Vercel preview run.",
+          "No live model provider, durable database, or production connector was exercised.",
+        ]
+      : [
+          "Local measurements do not establish hosted Vercel or Neon latency.",
+          "No live model provider or production connector was exercised.",
+        ],
   };
 
   const outputDirectory = resolve("reports");

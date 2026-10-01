@@ -3,10 +3,8 @@ import { z } from "zod";
 
 import { resolveRequestIdentity } from "@/lib/server/auth";
 import { errorResponse, json } from "@/lib/server/http";
-import {
-  appendAudit,
-  createTicketDraft,
-} from "@/lib/server/store";
+import { appendAudit } from "@/lib/server/store";
+import { createTicketDraft } from "@/lib/server/tickets";
 
 const draftSchema = z.object({
   question: z.string().trim().min(2).max(1200),

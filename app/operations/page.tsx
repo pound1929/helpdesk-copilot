@@ -4,7 +4,7 @@ import { getOperationsData } from "@/lib/server/dashboard";
 
 export default async function OperationsPage() {
   const identity = await getCurrentIdentity();
-  const data = getOperationsData(identity);
+  const data = await getOperationsData(identity);
 
   return (
     <>

@@ -158,6 +158,7 @@ export function AskWorkspace() {
             nonce: draft.nonce,
             idempotencyKey: crypto.randomUUID(),
             simulator,
+            confirmationToken: draft.confirmationToken,
           }),
         },
       );
