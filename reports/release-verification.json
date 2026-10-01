@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-10-01T21:50:00.085Z",
+  "profile": "deployed replay verification at https://temporary-instant-crystal-hl3vv07.vercel.app",
+  "checks": [
+    {
+      "name": "deployment security headers",
+      "durationMs": 254.26491999999996
+    },
+    {
+      "name": "authorized grounded answer",
+      "durationMs": 1199.600114
+    },
+    {
+      "name": "restricted evidence suppression",
+      "durationMs": 332.7220470000002
+    },
+    {
+      "name": "department-authorized evidence",
+      "durationMs": 233.0168480000002
+    },
+    {
+      "name": "unsupported question abstention",
+      "durationMs": 206.24877300000026
+    },
+    {
+      "name": "idempotent confirmed ticket",
+      "durationMs": 555.9205349999997
+    },
+    {
+      "name": "ambiguous connector outcome",
+      "durationMs": 191.74695800000018
+    },
+    {
+      "name": "five-user concurrent replay",
+      "durationMs": 431.7988700000001
+    }
+  ],
+  "concurrentReplay": {
+    "samples": 5,
+    "p95Ms": 142.99,
+    "maxMs": 142.99,
+    "targetMs": 10000
+  },
+  "limitations": [
+    "Hosted measurements reflect one temporary Vercel preview run.",
+    "No live model provider, durable database, or production connector was exercised."
+  ]
+}
