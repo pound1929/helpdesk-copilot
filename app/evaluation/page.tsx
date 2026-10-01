@@ -5,6 +5,16 @@ import { getEvaluationPageData } from "@/lib/server/dashboard";
 export default async function EvaluationPage() {
   const identity = await getCurrentIdentity();
   const data = getEvaluationPageData(identity);
+  const selectedRun = data.runs.find((run) => run.status === "selected");
+  const selectedRecall = selectedRun
+    ? (selectedRun.metrics.recallAt5[0] / selectedRun.metrics.recallAt5[1]) *
+      100
+    : 0;
+  const selectedCitationSupport = selectedRun
+    ? (selectedRun.metrics.citationSupport[0] /
+        selectedRun.metrics.citationSupport[1]) *
+      100
+    : 0;
 
   return (
     <>
@@ -118,25 +128,28 @@ export default async function EvaluationPage() {
             </div>
             <aside className="side-stack">
               <div className="info-card">
-                <h3>Candidate D</h3>
+                <h3>{selectedRun?.name ?? "Selected run"}</h3>
                 <div className="metric-bar">
                   <div className="metric-label">
                     <span>Evidence Recall@5</span>
-                    <strong>92.5%</strong>
+                    <strong>{selectedRecall.toFixed(1)}%</strong>
                   </div>
                   <div className="metric-track">
-                    <div className="metric-fill" style={{ width: "92.5%" }} />
+                    <div
+                      className="metric-fill"
+                      style={{ width: `${selectedRecall}%` }}
+                    />
                   </div>
                 </div>
                 <div className="metric-bar">
                   <div className="metric-label">
                     <span>Citation support</span>
-                    <strong>97.1%</strong>
+                    <strong>{selectedCitationSupport.toFixed(1)}%</strong>
                   </div>
                   <div className="metric-track">
                     <div
                       className="metric-fill orange"
-                      style={{ width: "97.1%" }}
+                      style={{ width: `${selectedCitationSupport}%` }}
                     />
                   </div>
                 </div>
