@@ -1324,8 +1324,12 @@ strong {
 
   .sidebar {
     box-shadow: 10px 0 50px rgb(0 0 0 / 20%);
+    height: 100dvh;
     left: 0;
     max-width: 275px;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
     position: fixed;
     top: 0;
     transform: translateX(-105%);
