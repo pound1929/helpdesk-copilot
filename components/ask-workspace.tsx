@@ -14,11 +14,31 @@ type Message =
   | { id: string; role: "assistant"; answer: CopilotAnswer };
 
 const prompts = [
-  "VPN 連不上，顯示 VPN-412",
-  "What does ERP-FI-204 mean?",
-  "I changed phones. How do I move MFA?",
-  "Can I install a new developer tool?",
-  "What is the cafeteria menu today?",
+  {
+    category: "Connectivity",
+    mark: "V",
+    question: "VPN 連不上，顯示 VPN-412",
+  },
+  {
+    category: "Finance systems",
+    mark: "E",
+    question: "What does ERP-FI-204 mean?",
+  },
+  {
+    category: "Account security",
+    mark: "M",
+    question: "I changed phones. How do I move MFA?",
+  },
+  {
+    category: "Software access",
+    mark: "S",
+    question: "Can I install a new developer tool?",
+  },
+  {
+    category: "Unsupported example",
+    mark: "?",
+    question: "What is the cafeteria menu today?",
+  },
 ];
 
 function unwrap<T>(payload: { data?: T; error?: { message: string } }) {
@@ -45,6 +65,16 @@ export function AskWorkspace() {
         .find((message) => message.role === "assistant")?.answer,
     [messages],
   );
+
+  function resetConversation() {
+    setInput("");
+    setConversationId(undefined);
+    setMessages([]);
+    setSelectedCitation(undefined);
+    setDraft(undefined);
+    setTicket(undefined);
+    setError(undefined);
+  }
 
   async function ask(question: string) {
     const trimmed = question.trim();
@@ -144,33 +174,60 @@ export function AskWorkspace() {
     <section className="ask-grid">
       <div className="chat-card">
         <div className="chat-topline">
-          <div>
+          <div className="chat-context">
             <span className="copilot-orb">✦</span>
             <span>
-              <strong>Northstar support</strong>
-              <small>Evidence checked before display</small>
+              <strong>Support Copilot</strong>
+              <small>Grounded answers · permission-aware sources</small>
             </span>
           </div>
-          <span className="mode-label">Recorded scenario</span>
+          <div className="chat-actions">
+            {messages.length ? (
+              <button
+                type="button"
+                className="text-button"
+                onClick={resetConversation}
+                disabled={pending}
+              >
+                New conversation
+              </button>
+            ) : null}
+            <span className="mode-label">
+              <span className="status-dot" />
+              Replay mode
+            </span>
+          </div>
         </div>
         <div className="conversation" aria-live="polite">
           {messages.length === 0 ? (
             <div className="welcome-state">
               <span className="welcome-orb">H</span>
-              <h2>How can I help today?</h2>
+              <span className="welcome-kicker">Northstar support</span>
+              <h2>What can we solve together?</h2>
               <p>
-                Ask in English or Chinese. I’ll answer only when approved,
-                authorized evidence supports the response.
+                Ask in English or Chinese. Copilot answers from approved
+                knowledge, shows its evidence, and hands off safely when needed.
               </p>
+              <div className="welcome-trust">
+                <span>✓ Evidence linked</span>
+                <span>✓ Access checked</span>
+                <span>✓ Safe handoff</span>
+              </div>
               <div className="prompt-grid">
                 {prompts.map((prompt) => (
                   <button
                     type="button"
-                    key={prompt}
-                    onClick={() => ask(prompt)}
+                    key={prompt.question}
+                    onClick={() => ask(prompt.question)}
                   >
-                    <span>↗</span>
-                    {prompt}
+                    <span className="prompt-mark">{prompt.mark}</span>
+                    <span className="prompt-copy">
+                      <small>{prompt.category}</small>
+                      <strong>{prompt.question}</strong>
+                    </span>
+                    <span className="prompt-arrow" aria-hidden="true">
+                      →
+                    </span>
                   </button>
                 ))}
               </div>
@@ -185,7 +242,10 @@ export function AskWorkspace() {
                 ) : (
                   <div className="message assistant-message" key={message.id}>
                     <div className="answer-heading">
-                      <span className="copilot-orb">✦</span>
+                      <span className="assistant-label">
+                        <span className="copilot-orb">✦</span>
+                        Copilot
+                      </span>
                       <span
                         className={`answer-state state-${message.answer.state}`}
                       >
@@ -225,23 +285,41 @@ export function AskWorkspace() {
             </div>
           )}
         </div>
-        {error ? <div className="error-banner">{error}</div> : null}
+        {error ? (
+          <div className="error-banner" role="alert">
+            <span>
+              <strong>Something went wrong</strong>
+              {error}
+            </span>
+            <button type="button" onClick={() => setError(undefined)}>
+              Dismiss
+            </button>
+          </div>
+        ) : null}
         {latestAnswer?.nextAction === "create_ticket" && !draft && !ticket ? (
           <div className="handoff-bar">
-            <div>
+            <span className="handoff-icon" aria-hidden="true">
+              ↗
+            </span>
+            <div className="handoff-copy">
               <strong>Human handoff is available</strong>
-              <span>Review the exact payload before anything is created.</span>
+              <span>
+                Prepare a ticket, review every detail, then explicitly confirm.
+              </span>
             </div>
             <button type="button" onClick={prepareDraft} disabled={pending}>
-              Prepare ticket
+              {pending ? "Preparing…" : "Review ticket"}
             </button>
           </div>
         ) : null}
         {draft ? (
           <div className="draft-card">
             <div className="draft-heading">
-              <span>Ticket preview</span>
-              <small>Confirmation expires in 15 minutes</small>
+              <span>
+                <span className="draft-step">1</span>
+                Review ticket
+              </span>
+              <small>Expires in 15 minutes</small>
             </div>
             <h3>{draft.summary}</h3>
             <dl>
@@ -280,7 +358,7 @@ export function AskWorkspace() {
                 onClick={() => confirmTicket("success")}
                 disabled={pending}
               >
-                Confirm & submit
+                {pending ? "Submitting…" : "Confirm & submit"}
               </button>
             </div>
           </div>
@@ -325,9 +403,15 @@ export function AskWorkspace() {
             }}
           />
           <div className="composer-footer">
-            <span>Enter to send · Shift + Enter for a new line</span>
+            <span className="composer-hint">
+              <span className="status-dot" />
+              Sources are checked against your current access
+            </span>
+            <span className="keyboard-hint">
+              <kbd>Enter</kbd> send · <kbd>Shift</kbd> + <kbd>Enter</kbd> line
+            </span>
             <button type="submit" disabled={!input.trim() || pending}>
-              Send
+              {pending ? "Checking…" : "Send"} <span aria-hidden="true">↑</span>
             </button>
           </div>
         </form>
@@ -344,10 +428,13 @@ export function AskWorkspace() {
         </div>
         {selectedCitation ? (
           <div className="source-detail">
-            <div className="document-icon">D</div>
-            <div>
-              <h3>{selectedCitation.title}</h3>
-              <p className="source-section">{selectedCitation.section}</p>
+            <div className="source-title">
+              <div className="document-icon">D</div>
+              <div>
+                <span className="source-type">Published knowledge</span>
+                <h3>{selectedCitation.title}</h3>
+                <p className="source-section">{selectedCitation.section}</p>
+              </div>
             </div>
             <blockquote>{selectedCitation.excerpt}</blockquote>
             <div className="source-foot">

@@ -20,8 +20,13 @@ export function PageHeader({
         <p>{description}</p>
       </div>
       <div className="header-meta">
-        <span className="status-dot" />
-        Policy checks active
+        <span className="header-meta-icon" aria-hidden="true">
+          ✓
+        </span>
+        <span>
+          <strong>Authorized view</strong>
+          <small>Policy checks active</small>
+        </span>
       </div>
     </header>
   );
