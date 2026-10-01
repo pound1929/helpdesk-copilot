@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-10-01T21:48:38.009Z",
-  "profile": "local production build, replay mode, synthetic data",
+  "generatedAt": "2026-10-01T21:50:00.085Z",
+  "profile": "deployed replay verification at https://temporary-instant-crystal-hl3vv07.vercel.app",
   "checks": [
     {
       "name": "deployment security headers",
-      "durationMs": 10.996355999999992
+      "durationMs": 254.26491999999996
     },
     {
       "name": "authorized grounded answer",
-      "durationMs": 37.93059000000005
+      "durationMs": 1199.600114
     },
     {
       "name": "restricted evidence suppression",
-      "durationMs": 12.153697999999963
+      "durationMs": 332.7220470000002
     },
     {
       "name": "department-authorized evidence",
-      "durationMs": 7.059789000000023
+      "durationMs": 233.0168480000002
     },
     {
       "name": "unsupported question abstention",
-      "durationMs": 6.7761540000000196
+      "durationMs": 206.24877300000026
     },
     {
       "name": "idempotent confirmed ticket",
-      "durationMs": 22.511031000000003
+      "durationMs": 555.9205349999997
     },
     {
       "name": "ambiguous connector outcome",
-      "durationMs": 5.73795599999994
+      "durationMs": 191.74695800000018
     },
     {
       "name": "five-user concurrent replay",
-      "durationMs": 19.567553999999973
+      "durationMs": 431.7988700000001
     }
   ],
   "concurrentReplay": {
     "samples": 5,
-    "p95Ms": 8.16,
-    "maxMs": 8.16,
+    "p95Ms": 142.99,
+    "maxMs": 142.99,
     "targetMs": 10000
   },
   "limitations": [
-    "Local measurements do not establish hosted Vercel or Neon latency.",
-    "No live model provider or production connector was exercised."
+    "Hosted measurements reflect one temporary Vercel preview run.",
+    "No live model provider, durable database, or production connector was exercised."
   ]
 }
