@@ -11,7 +11,7 @@ production outcomes.
 | Confirmation uses actor, tenant, nonce, expiry, and payload hash | Implemented | Confirmation core and ticket service |
 | Confirming the same action is idempotent | Implemented in demo and schema | In-memory map; PostgreSQL key table |
 | External connector delivery is production-ready | Not claimed | Behavior is explicitly labeled simulated |
-| Candidate D achieved 92.5% Recall@5 | Synthetic recorded demonstration | 75/80 in the seeded evaluation run |
+| Candidate D achieved 93.8% Recall@5 | Synthetic recorded demonstration | 75/80 in the seeded evaluation run |
 | Displayed isolation checks have zero failures | Synthetic recorded demonstration | 40/40 seeded checks |
 | The system meets the 10-second p95 release target | Not measured in production | Synthetic replay latency only |
 | This system was delivered at Makalot | Explicitly false | Standalone portfolio recreation |

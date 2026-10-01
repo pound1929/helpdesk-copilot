@@ -58,6 +58,12 @@ const navItems = [
     mark: "O",
     capability: "operations",
   },
+  {
+    href: "/case-study",
+    label: "Case study",
+    description: "See the system story",
+    mark: "C",
+  },
 ] as const;
 
 export function AppShell({
